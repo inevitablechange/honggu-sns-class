@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인스타 크리에이터 모집, AI로 만들고 예약하기</title>
+<meta name="description" content="인스타 크리에이터 모집 콘텐츠를 AI로 만들고 예약하는 1:1 과외 강의 자료. 프롬프트는 복사 버튼으로 가져가세요.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-title="인스타 크리에이터 모집 자동화">
+<div id="progress"></div>
+<main id="deck">
+<div class="frame"><section class="slide" data-p="" data-section="시작" data-title="표지">
+  <img class="cover-mascot" src="images/cover-mascot.png" alt="" width="420">
+  <p class="path">AI with Paul · 1:1 과외</p>
+  <h1 style="font-size:96px;margin-top:70px">인스타 크리에이터 모집,<br>AI로 만들고 예약하기</h1>
+  <p class="lead">글 한 번 정리하면 카드뉴스, 릴스, 예약 업로드까지</p>
+  <div class="cols c3" style="margin-top:80px">
+    <div class="card"><h3>화면은 같이 보며</h3><p class="small sub">강의 화면을 같이 보면서 따라와요.</p></div>
+    <div class="card"><h3>프롬프트는 복사로</h3><p class="small sub">글자 위 노란 버튼을 누르면 바로 복사돼요.</p></div>
+    <div class="card"><h3>막히면 바로 말하기</h3><p class="small sub">처음엔 다 막혀요. 바로 물어봐 주세요.</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>1</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="시작" data-title="오늘 완성 모습">
+  <p class="path">오늘 할 일</p>
+  <h1>오늘은 이 네 단계를 끝까지 해요</h1>
+  <div class="flow mt-l">
+    <div class="node"><b>① 모집 글</b>Claude와 대화하며 모집 내용과 캡션을 정리해요</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>② 카드뉴스</b>같은 내용으로 피드용 이미지 5장</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>③ 릴스</b>글자가 움직이는 세로 영상 1개</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>④ 예약 업로드</b>정한 시간에 인스타에 자동으로 올라가요</div>
+  </div>
+  <p class="mt-l">사진이나 영상 재료가 없어도 돼요. <mark>글자와 도형만으로 카드뉴스와 릴스를 만들어요.</mark></p>
+  <p class="sub">한 번 해두면 다음부터는 모집 내용만 바꿔서 같은 순서로 다시 찍어내면 돼요.</p>
+<div class="foot"><span>AI with Paul</span><span>2</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="시작" data-title="세팅 체크">
+  <p class="path">세팅</p>
+  <h1>시작 전에 세 가지만 같이 세팅해요</h1>
+  <ul class="checks compact mt" data-id="prep">
+    <li><span class="box">✓</span><div><b>Claude Pro 구독 + 데스크톱 앱</b><span><a href="https://claude.ai/download" target="_blank" rel="noopener"><code>claude.ai/download</code></a> 에서 앱을 받고 로그인해요. 오늘 쓰는 Code 탭은 Pro부터 돼요.</span></div></li>
+    <li><span class="box">✓</span><div><b>크롬 설치</b><span>카드뉴스를 이미지로 뽑을 때 써요. <a href="https://www.google.com/chrome/" target="_blank" rel="noopener"><code>google.com/chrome</code></a></span></div></li>
+    <li><span class="box">✓</span><div><b>인스타 프로페셔널 계정</b><span>예약 업로드에 필요해요. 다음 장에서 1분이면 바꿔요.</span></div></li>
+  </ul>
+<div class="foot"><span>AI with Paul</span><span>3</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="시작" data-title="프로페셔널 계정으로 바꾸기">
+  <p class="path">세팅 · 인스타</p>
+  <h1>인스타를 프로페셔널 계정으로 바꿔요</h1>
+  <ol class="steps mt">
+    <li>인스타 앱 → 내 프로필 → 오른쪽 위 <b>≡</b>(메뉴)를 눌러요.</li>
+    <li><b>계정 유형 및 도구</b> → <b>프로페셔널 계정으로 전환</b>을 눌러요.</li>
+    <li>카테고리를 고르고 <b>크리에이터</b> 또는 <b>비즈니스</b>를 선택해요.</li>
+  </ol>
+  <p class="mt sub">무료이고, 기존 게시물과 팔로워는 그대로예요. 대신 인사이트(조회수·도달)와 예약 기능이 생겨요. 메뉴 이름이 조금 다르면 손을 들어 주세요.</p>
+<div class="foot"><span>AI with Paul</span><span>4</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="시작" data-title="작업 폴더와 Code 탭">
+  <p class="path">세팅 · Claude</p>
+  <h1>작업 폴더를 만들고 Code 탭에 연결해요</h1>
+  <ol class="steps mt">
+    <li>바탕화면에 <b>인스타모집</b> 폴더를 새로 만들어요.</li>
+    <li>Claude 앱 왼쪽 위 <b>Code 탭</b>을 눌러요. 환경은 <b>Local</b>로 둬요.</li>
+    <li><b>Select folder</b>에서 방금 만든 <b>인스타모집</b> 폴더를 골라요.</li>
+  </ol>
+  <div class="cols c2 mt">
+    <div class="card"><h3>채팅</h3><p class="small">대화로 답을 받아요. 결과는 채팅창 안에만 있어요.</p></div>
+    <div class="card tint p1"><h3 class="ac">Code 탭</h3><p class="small">내 폴더에 진짜 파일(이미지·영상)을 만들어 줘요. 오늘은 여기서 해요.</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>5</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="1" data-section="① 모집 글" data-title="1-1 모집 내용 정리하기">
+  <p class="path">① 모집 글 · 1-1 · 프롬프트</p>
+  <h1>Claude가 묻고, 나는 답만 해요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>1-1 모집 내용 정리하기</span><button class="copy" type="button" aria-label="1-1 모집 내용 정리하기 프롬프트 복사">복사</button></div><pre>인스타에 올릴 크리에이터 모집 게시물을 만들 거야.
+바로 쓰지 말고 필요한 걸 하나씩 물어봐줘. 다 모이면 모집정보.txt로 저장해줘.</pre></div>
+  <p class="prompt-note">어떤 크리에이터를, 무슨 일을, 어떤 혜택으로, 언제까지, 어떻게 지원하는지 물어볼 거예요. <b>보수와 조건은 꼭 직접 답해요.</b> Claude가 지어내면 안 되는 부분이에요.</p>
+<div class="foot"><span>AI with Paul</span><span>6</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="1" data-section="① 모집 글" data-title="1-2 캡션과 해시태그">
+  <p class="path">① 모집 글 · 1-2 · 프롬프트</p>
+  <h1>인스타 캡션과 해시태그를 받아요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>1-2 캡션과 해시태그</span><button class="copy" type="button" aria-label="1-2 캡션과 해시태그 프롬프트 복사">복사</button></div><pre>모집정보.txt로 인스타 캡션과 해시태그 10개를 써줘.
+첫 줄은 눈에 띄게, 마지막 줄은 지원 방법으로. 캡션.txt로 저장해줘.</pre></div>
+  <div class="cols c2 mt">
+    <div class="card"><h3>마음에 안 들면</h3><p class="small">"더 짧게", "말투를 친근하게", "혜택을 첫 줄로"처럼 하나씩 말해요.</p></div>
+    <div class="card tint p1"><h3 class="ac">참고하고 싶은 공고가 있으면</h3><p class="small">인스타에서 '크리에이터 모집'을 검색해 마음에 드는 걸 캡처해서 같이 보내요.</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>7</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="2" data-section="② 카드뉴스" data-title="2-1 카드뉴스 만들기">
+  <p class="path">② 카드뉴스 · 2-1 · 프롬프트</p>
+  <h1>같은 내용으로 카드뉴스 5장을 만들어요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>2-1 카드뉴스 만들기</span><button class="copy" type="button" aria-label="2-1 카드뉴스 만들기 프롬프트 복사">복사</button></div><pre>모집정보.txt로 인스타 카드뉴스 5장을 1080×1350 이미지로 만들어줘.
+사진 없이 글자와 도형만 쓰고, 카드뉴스 폴더에 저장해줘.</pre></div>
+  <p class="prompt-note">이미지를 뽑는 도구가 없으면 설치해도 되냐고 물어봐요. <b>허용</b>을 누르면 돼요. 다 되면 카드뉴스 폴더를 열어 직접 확인해요.</p>
+<div class="foot"><span>AI with Paul</span><span>8</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="2" data-section="② 카드뉴스" data-title="2-2 구체적으로 고치기">
+  <p class="path">② 카드뉴스 · 2-2 · 프롬프트</p>
+  <h1>고칠 곳은 장 번호와 함께 구체적으로</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>2-2 고쳐 달라고 하기</span><button class="copy" type="button" aria-label="2-2 고쳐 달라고 하기 프롬프트 복사">복사</button></div><pre>[몇 번째] 카드의 [어디]를 [어떻게] 바꿔줘.
+다른 카드는 그대로 둬.</pre></div>
+  <div class="cols c2 mt">
+    <div class="card"><h3>이렇게 말하면 헤매요</h3><p class="small">"좀 별로야", "더 예쁘게"</p></div>
+    <div class="card tint p1"><h3 class="ac">이렇게 말하면 바로 고쳐요</h3><p class="small">"1번 카드 제목을 2배 크게, 배경을 진한 남색으로"</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>9</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="2" data-section="② 카드뉴스" data-title="체크포인트 카드뉴스">
+  <p class="path">② 카드뉴스 · 체크포인트</p>
+  <h1>올리기 전에 확인해요</h1>
+  <ul class="checks compact mt" data-id="cp-card">
+    <li><span class="box">✓</span><div><b>5장 모두 있어요</b><span>카드뉴스 폴더에 이미지 5개가 순서대로 있어요.</span></div></li>
+    <li><span class="box">✓</span><div><b>글자가 폰에서 읽혀요</b><span>폰으로 옮겨서 한 번 넘겨 봐요.</span></div></li>
+    <li><span class="box">✓</span><div><b>내용이 사실이에요</b><span>보수·조건·마감일이 내가 답한 것과 같아요.</span></div></li>
+  </ul>
+<div class="foot"><span>AI with Paul</span><span>10</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="3" data-section="③ 릴스" data-title="모션그래픽이란">
+  <p class="path">③ 릴스 · 모션그래픽</p>
+  <h1>촬영 없이, 글자가 움직이는 영상을 만들어요</h1>
+  <div class="cols c3 mt-l">
+    <div class="card"><h3>튀어 오르는 제목</h3><p class="small">"크리에이터 모집"이 아래에서 톡 튀어 올라요.</p></div>
+    <div class="card"><h3>미끄러지는 혜택 카드</h3><p class="small">혜택이 한 줄씩 옆에서 들어와요.</p></div>
+    <div class="card"><h3>마지막 지원 방법</h3><p class="small">끝 2초는 지원 방법을 크게 보여줘요.</p></div>
+  </div>
+  <p class="mt-l sub">영상을 만드는 무료 도구(ffmpeg)가 필요해요. 설치는 Claude에게 시키면 되고, 카드뉴스 고치는 동안 미리 해 둬도 좋아요.</p>
+<div class="foot"><span>AI with Paul</span><span>11</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="3" data-section="③ 릴스" data-title="3-1 영상 도구 준비">
+  <p class="path">③ 릴스 · 3-1 · 프롬프트</p>
+  <h1>영상 도구 설치도 말로 시켜요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>3-1 영상 도구 준비</span><button class="copy" type="button" aria-label="3-1 영상 도구 준비 프롬프트 복사">복사</button></div><pre>세로 영상을 만들려고 해. ffmpeg가 있는지 확인하고 없으면 설치해줘.
+설치하기 전에 무엇을 어디서 받는지 먼저 말해줘.</pre></div>
+  <p class="prompt-note">5분쯤 걸려요. 관리자 비밀번호 창이 뜨면 Mac은 비밀번호를, Windows는 '예'를 눌러요.</p>
+<div class="foot"><span>AI with Paul</span><span>12</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="3" data-section="③ 릴스" data-title="3-2 릴스 만들기">
+  <p class="path">③ 릴스 · 3-2 · 프롬프트</p>
+  <h1>장면 계획을 먼저 보고 만들어요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>3-2 릴스 만들기</span><button class="copy" type="button" aria-label="3-2 릴스 만들기 프롬프트 복사">복사</button></div><pre>모집정보.txt로 15초 세로 릴스(1080×1920)를 글자 모션그래픽으로 만들어줘.
+배경음을 넣고, 만들기 전에 장면 계획을 표로 먼저 보여줘.</pre></div>
+  <p class="prompt-note">표를 보고 "제목 장면을 1초 더 길게"처럼 먼저 고친 뒤 만들어 달라고 해요. 다시 만드는 일이 줄어요. 배경음은 저작권 걱정 없는 무료 음원으로 받아 달라고 해요.</p>
+<div class="foot"><span>AI with Paul</span><span>13</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="3" data-section="③ 릴스" data-title="체크포인트 릴스">
+  <p class="path">③ 릴스 · 체크포인트</p>
+  <h1>소리 켜고 끝까지 봐요</h1>
+  <ul class="checks compact mt" data-id="cp-reels">
+    <li><span class="box">✓</span><div><b>세로 영상이에요</b><span>폰 화면을 꽉 채우고, 글자가 잘리지 않아요.</span></div></li>
+    <li><span class="box">✓</span><div><b>첫 1~2초에 눈길이 가요</b><span>"크리에이터 모집"이 바로 보여요.</span></div></li>
+    <li><span class="box">✓</span><div><b>마지막에 지원 방법이 있어요</b><span>보고 나서 뭘 하면 되는지 알 수 있어요.</span></div></li>
+  </ul>
+<div class="foot"><span>AI with Paul</span><span>14</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 예약 업로드" data-title="예약 업로드란">
+  <p class="path">④ 예약 업로드</p>
+  <h1>정한 시간에 인스타에 저절로 올라가게 해요</h1>
+  <div class="cols c2 mt">
+    <div class="card"><h3>지금까지는</h3><p class="small">올릴 시간에 맞춰 폰을 켜고 직접 올렸어요.</p></div>
+    <div class="card tint p2"><h3 class="ac">예약하면</h3><p class="small">미리 넣어 두면 그 시간에 알아서 올라가요. Claude에게 말로 예약까지 시킬 수 있어요.</p></div>
+  </div>
+  <p class="mt-l">오늘은 <b>Buffer</b>라는 무료 예약 도구를 써요. Claude와 연결돼서 "내일 9시에 올려줘"가 돼요.</p>
+<div class="foot"><span>AI with Paul</span><span>15</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 예약 업로드" data-title="4-1 Buffer에 인스타 연결">
+  <p class="path">④ 예약 업로드 · 4-1</p>
+  <h1>Buffer에 가입하고 인스타를 연결해요</h1>
+  <ol class="steps mt">
+    <li><a href="https://buffer.com" target="_blank" rel="noopener"><code>buffer.com</code></a>에서 무료로 가입해요(카드 등록 없음).</li>
+    <li>채널 연결에서 <b>Instagram</b>을 골라 내 계정으로 로그인해요.</li>
+    <li>연결된 인스타가 왼쪽 목록에 보이면 성공이에요.</li>
+  </ol>
+  <p class="mt sub">무료 플랜은 계정 3개, 계정마다 예약 10개까지예요. 인스타가 연결 안 되면 프로페셔널 계정인지 먼저 봐요.</p>
+<div class="foot"><span>AI with Paul</span><span>16</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 예약 업로드" data-title="4-2 Claude에 Buffer 연결">
+  <p class="path">④ 예약 업로드 · 4-2</p>
+  <h1>Claude에 Buffer를 연결해요</h1>
+  <ol class="steps mt">
+    <li>Claude 앱 <b>설정</b> → <b>커넥터</b>에서 <b>Buffer</b>를 찾아 <b>연결</b>을 눌러요.</li>
+    <li>Buffer 로그인 창이 뜨면 로그인하고 허용해요.</li>
+    <li>Claude 채팅에서 "Buffer에 연결된 계정 알려줘"라고 보내 내 인스타가 나오는지 봐요.</li>
+  </ol>
+  <p class="mt sub">커넥터는 Claude가 다른 서비스를 대신 쓰게 해 주는 연결이에요. 내가 허용한 범위 안에서만 움직여요.</p>
+<div class="foot"><span>AI with Paul</span><span>17</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 예약 업로드" data-title="4-3 말로 예약하기">
+  <p class="path">④ 예약 업로드 · 4-3 · 프롬프트</p>
+  <h1>말로 예약을 넣고, 이미지는 붙이기만 해요</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>4-3 예약 넣기</span><button class="copy" type="button" aria-label="4-3 예약 넣기 프롬프트 복사">복사</button></div><pre>캡션.txt 내용으로 Buffer에 내 인스타 게시물을 내일 오전 9시로 예약해줘.
+먼저 초안으로 넣어줘.</pre></div>
+  <ol class="steps compact mt">
+    <li>Buffer 화면에서 방금 생긴 초안을 열어요.</li>
+    <li>카드뉴스 5장(또는 릴스 영상)을 <b>끌어다 붙여요</b>. 내 컴퓨터 파일은 Claude가 직접 못 올려요.</li>
+    <li>미리보기를 확인하고 <b>예약</b>을 눌러요.</li>
+  </ol>
+<div class="foot"><span>AI with Paul</span><span>18</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 예약 업로드" data-title="막히면 인스타 앱으로">
+  <p class="path">④ 예약 업로드 · 대안</p>
+  <h1>Buffer가 막히면 인스타 앱에서 바로 예약해요</h1>
+  <ol class="steps mt">
+    <li>인스타 앱에서 <b>+</b> → 카드뉴스나 릴스를 골라요.</li>
+    <li>캡션 화면 아래 <b>고급 설정</b>(또는 더보기)에서 <b>예약</b>을 켜요.</li>
+    <li>날짜와 시간을 정하고 <b>예약</b>을 눌러요.</li>
+  </ol>
+  <p class="mt sub">프로페셔널 계정이면 돼요. 캡션은 캡션.txt를 복사해서 붙이면 돼요. 메뉴 이름은 앱 버전마다 조금 달라요.</p>
+<div class="foot"><span>AI with Paul</span><span>19</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="매주 반복하기">
+  <p class="path">마무리 · 프롬프트</p>
+  <h1>오늘 순서를 스킬로 저장해 두면 다음엔 한 번에</h1>
+  <div class="prompt sm mt"><div class="prompt-head"><span>오늘 순서 저장하기</span><button class="copy" type="button" aria-label="오늘 순서 저장하기 프롬프트 복사">복사</button></div><pre>오늘 한 순서(모집정보 → 캡션 → 카드뉴스 → 릴스)를 insta-recruit 스킬로 저장해줘.
+다음엔 모집 내용만 바꾸면 같은 모양으로 나오게 해줘.</pre></div>
+  <p class="prompt-note">다음부터는 새 모집 내용을 알려주고 "insta-recruit 해줘"라고 하면 돼요.</p>
+<div class="foot"><span>AI with Paul</span><span>20</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="다음 단계">
+  <p class="path">마무리</p>
+  <h1>다음에 더 해볼 수 있는 것들</h1>
+  <div class="cols c3 mt-l">
+    <div class="card"><h3>채널 늘리기</h3><p class="small">Buffer에 쓰레드·유튜브 쇼츠를 더 연결하면 같은 콘텐츠를 한 번에 여러 곳에 예약해요.</p></div>
+    <div class="card"><h3>내 영상 넣기</h3><p class="small">직접 찍은 영상이 생기면 그 위에 자막과 모션그래픽을 얹을 수 있어요.</p></div>
+    <div class="card"><h3>사업 홈페이지</h3><p class="small">모집 공고를 받을 내 홈페이지도 말로 만들 수 있어요.</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>21</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="질문과 마무리">
+  <p class="path">Q&amp;A</p>
+  <h1 style="font-size:120px;margin-top:40px">질문 받을게요</h1>
+  <p class="lead">혼자 해보다 막히면 편하게 물어봐 주세요.</p>
+  <div class="cols c2 mt-l">
+    <div class="card"><h3>프롬프트 다시 가져가기</h3><p class="small">이 주소 뒤에 <code>/prompts</code>를 붙이면 프롬프트 모음이 열려요.</p></div>
+    <div class="card"><h3>슬라이드 다시 보기</h3><p class="small">같은 주소에서 S 키를 누르면 스크롤로 훑어볼 수 있어요.</p></div>
+  </div>
+<div class="foot"><span>AI with Paul</span><span>22</span></div></section></div>
+<div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="친구 추가와 후기">
+  <p class="path">마무리</p><h1 style="margin-top:10px">오늘 수고 많으셨어요</h1><p class="lead">휴대폰 카메라로 찍어 주세요. 마지막으로 두 가지만 부탁드려요.</p><div style="display:flex;gap:48px;justify-content:center;margin-top:36px"><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m2 0h1m4 0h1m1 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m2 0h4m2 0h2m1 0h1m3 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m5 0h1m5 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h1m3 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m5 0h1m3 0h2m2 0h1m-25 1h1m1 0h5m3 0h4m3 0h1m2 0h1m1 0h1m3 0h5m-30 1h2m2 0h1m1 0h2m3 0h2m2 0h2m1 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m2 0h2m1 0h4m1 0h1m3 0h2m2 0h2m1 0h1m1 0h2m-30 1h1m2 0h1m4 0h4m2 0h3m2 0h6m1 0h4m-32 1h1m1 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h3m2 0h1m-33 1h3m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h4m1 0h1m2 0h1m2 0h1m1 0h2m-32 1h3m1 0h2m1 0h1m1 0h2m3 0h2m4 0h1m3 0h3m3 0h1m-31 1h3m1 0h1m3 0h3m3 0h1m3 0h8m2 0h2m-30 1h1m2 0h5m1 0h2m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m3 0h1m-33 1h5m2 0h1m2 0h1m3 0h1m3 0h4m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m2 0h4m1 0h2m-32 1h4m3 0h2m2 0h1m1 0h2m1 0h1m3 0h2m2 0h7m-29 1h1m2 0h2m1 0h5m5 0h1m3 0h1m1 0h2m2 0h2m1 0h2m-33 1h3m1 0h2m3 0h2m1 0h1m2 0h3m1 0h2m1 0h2m2 0h1m5 0h1m-33 1h1m4 0h2m1 0h5m7 0h2m6 0h2m1 0h1m-32 1h1m2 0h3m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h3m1 0h3m-31 1h1m3 0h4m2 0h2m2 0h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1m-24 1h2m2 0h1m1 0h1m1 0h7m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m2 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m1 0h1m3 0h1m2 0h2m2 0h1m1 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h4m3 0h2m2 0h1m2 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m1 0h5m2 0h2m2 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h6m2 0h1m1 0h2m2 0h2m1 0h1m-30 1h1m5 0h1m2 0h1m2 0h1m2 0h1m2 0h1m2 0h2m3 0h1m1 0h1m1 0h1m-31 1h7m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m2 0h6m3 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">카톡 채널 친구 추가</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">수업 뒤 질문, 다음 수업 소식을 여기로 보내 드려요</p></div><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m3 0h2m1 0h1m2 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m1 0h1m1 0h9m1 0h5m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h2m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m3 0h1m1 0h3m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h3m1 0h1m2 0h3m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h5m1 0h1m-20 1h3m1 0h2m6 0h1m1 0h4m1 0h2m2 0h1m5 0h2m-32 1h1m1 0h1m1 0h1m3 0h1m4 0h1m2 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h2m2 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-32 1h1m1 0h2m3 0h2m1 0h2m2 0h2m1 0h2m2 0h2m2 0h2m1 0h1m1 0h2m-32 1h1m1 0h6m5 0h1m3 0h2m2 0h1m2 0h1m1 0h3m1 0h2m-33 1h2m2 0h1m5 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h1m-31 1h3m1 0h2m1 0h4m2 0h2m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m-30 1h2m2 0h1m1 0h1m5 0h5m1 0h9m1 0h2m-30 1h4m1 0h2m1 0h2m2 0h3m1 0h2m1 0h3m1 0h3m1 0h3m-29 1h1m1 0h1m3 0h2m3 0h1m1 0h3m2 0h7m1 0h2m1 0h2m-31 1h2m1 0h3m5 0h4m1 0h1m3 0h1m2 0h4m1 0h1m-28 1h2m3 0h3m1 0h6m4 0h2m2 0h1m1 0h1m3 0h1m-32 1h2m2 0h2m3 0h4m2 0h7m4 0h1m1 0h2m1 0h1m-33 1h1m3 0h2m4 0h2m2 0h3m2 0h2m2 0h1m2 0h1m2 0h1m2 0h1m-29 1h4m1 0h1m1 0h1m3 0h2m6 0h1m2 0h3m1 0h3m-32 1h5m1 0h3m3 0h1m1 0h2m1 0h3m2 0h2m1 0h1m4 0h2m-33 1h1m5 0h2m1 0h3m1 0h2m5 0h1m1 0h7m2 0h2m-25 1h1m2 0h2m1 0h2m2 0h2m1 0h4m3 0h2m-30 1h7m2 0h1m1 0h2m1 0h1m4 0h3m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h4m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h3m2 0h2m2 0h11m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m6 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m4 0h2m2 0h2m-28 1h1m5 0h1m1 0h4m1 0h4m2 0h2m1 0h3m2 0h2m3 0h1m-33 1h7m2 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">후기 남기기</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">30초면 돼요. 다음에 오실 분들께 큰 도움이 돼요</p></div></div><p class="sub" style="margin-top:22px;text-align:center">카카오톡 채널 “에이아이위드폴” · class.aiwithpaul.co.kr</p>
+<div class="foot"><span>AI with Paul</span><span>23</span></div></section></div>
+</main>
+<button class="edge l" id="edge-l" aria-label="이전 슬라이드"></button>
+<button class="edge r" id="edge-r" aria-label="다음 슬라이드"></button>
+<nav id="hud" aria-label="슬라이드 이동">
+  <button id="btn-prev" aria-label="이전">이전</button>
+  <span class="pos" id="pos" aria-live="polite"></span>
+  <button id="btn-next" aria-label="다음">다음</button>
+  <button id="btn-toc" aria-label="목차 열기">목차</button>
+  <button id="btn-mode" aria-label="보기 방식 바꾸기">스크롤</button>
+</nav>
+<div id="toc" role="dialog" aria-label="목차"><div class="panel"><strong style="font-size:20px">목차</strong></div></div>
+<div id="toast" role="status"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프롬프트 모음 · 인스타 크리에이터 모집</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  body{padding:60px 10vw;max-width:1100px;margin:0 auto}
+  h1{font-size:40px;margin-bottom:8px}
+  h2{font-size:26px;margin-top:48px;border-bottom:1px solid rgba(0,0,0,.12);padding-bottom:10px}
+  .item{margin:28px 0}
+  .item h3{font-size:18px;margin:0 0 8px}
+</style>
+</head>
+<body>
+<h1>프롬프트 모음</h1>
+<p class="sub">인스타 크리에이터 모집, AI로 만들고 예약하기</p>
+
+<h2>① 모집 글</h2>
+<div class="item"><h3>1-1 모집 내용 정리하기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>인스타에 올릴 크리에이터 모집 게시물을 만들 거야.
+바로 쓰지 말고 필요한 걸 하나씩 물어봐줘. 다 모이면 모집정보.txt로 저장해줘.</pre></div></div>
+<div class="item"><h3>1-2 캡션과 해시태그</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>모집정보.txt로 인스타 캡션과 해시태그 10개를 써줘.
+첫 줄은 눈에 띄게, 마지막 줄은 지원 방법으로. 캡션.txt로 저장해줘.</pre></div></div>
+
+<h2>② 카드뉴스</h2>
+<div class="item"><h3>2-1 카드뉴스 만들기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>모집정보.txt로 인스타 카드뉴스 5장을 1080×1350 이미지로 만들어줘.
+사진 없이 글자와 도형만 쓰고, 카드뉴스 폴더에 저장해줘.</pre></div></div>
+<div class="item"><h3>2-2 고쳐 달라고 하기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>[몇 번째] 카드의 [어디]를 [어떻게] 바꿔줘.
+다른 카드는 그대로 둬.</pre></div></div>
+
+<h2>③ 릴스</h2>
+<div class="item"><h3>3-1 영상 도구 준비</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>세로 영상을 만들려고 해. ffmpeg가 있는지 확인하고 없으면 설치해줘.
+설치하기 전에 무엇을 어디서 받는지 먼저 말해줘.</pre></div></div>
+<div class="item"><h3>3-2 릴스 만들기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>모집정보.txt로 15초 세로 릴스(1080×1920)를 글자 모션그래픽으로 만들어줘.
+배경음을 넣고, 만들기 전에 장면 계획을 표로 먼저 보여줘.</pre></div></div>
+
+<h2>④ 예약 업로드</h2>
+<div class="item"><h3>4-3 예약 넣기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>캡션.txt 내용으로 Buffer에 내 인스타 게시물을 내일 오전 9시로 예약해줘.
+먼저 초안으로 넣어줘.</pre></div></div>
+
+<h2>마무리</h2>
+<div class="item"><h3>오늘 순서 저장하기</h3><div class="prompt"><div class="prompt-head"><span>프롬프트</span><button class="copy">복사</button></div><pre>오늘 한 순서(모집정보 → 캡션 → 카드뉴스 → 릴스)를 insta-recruit 스킬로 저장해줘.
+다음엔 모집 내용만 바꾸면 같은 모양으로 나오게 해줘.</pre></div></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
